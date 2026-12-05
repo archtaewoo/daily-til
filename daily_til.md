@@ -988,3 +988,10 @@ settings = Settings.from_env()  # 예: APP_PORT=9000, APP_DEBUG=true
 ### 2026-12-01
 
 나중에 다시 볼 예정.
+
+
+---
+
+### 2026-12-05
+
+간단한 정리만.
